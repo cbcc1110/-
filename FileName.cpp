@@ -1,4 +1,4 @@
-﻿#include <iostream>
+#include <iostream>
 #include<fstream>
 #include<string>
 using namespace std;
@@ -233,7 +233,7 @@ public:
         }
         else
         {
-            cout << "------------------手机通讯录中全部联系人信息------------------" << endl;
+            cout << "---------------------手机通讯录中全部联系人信息--------------------" << endl;
             for (int i = 0; i < phonecount; i++)
             {
                 cout << arr[i] << endl;
@@ -403,7 +403,7 @@ public:
         }
         else
         {
-            cout << "---------------手机卡通讯录中全部联系人信息---------------" << endl;
+            cout << "---------------------手机卡通讯录中全部联系人信息------------------" << endl;
             for (int i = 0; i < simcount; i++)
             {
                 cout << simarr[i] << endl;
@@ -646,6 +646,8 @@ public:
                 string num1 = B.getnum(i);
                 A.add1(name, num1);
                 cout << "------------------联系人信息已成功从手机卡移动到手机中!------------------" << endl;
+                system("pause");
+                system("cls");
             }
         }
     }
@@ -681,6 +683,8 @@ public:
                 string num1 = A.getnum(i);
                 B.add1(name, num1);
                 cout << "------------------联系人信息已成功从手机移动到手机卡中!------------------" << endl;
+                system("pause");
+                system("cls");
             }
         }
     }
@@ -742,6 +746,8 @@ public:
 };
 int main()
 {
+    ofstream outFile("phonebook.txt");
+    ofstream out("simbook.txt");
     user u;
     int select;
     while (true)
